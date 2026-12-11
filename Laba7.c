@@ -6,13 +6,13 @@ int main() {
     setlocale(LC_CTYPE, "RUS");
     char c;
     scanf("%c", &c);
-
+    printf("Р’РІРµРґРёС‚Рµ Р·РЅР°Рє:\n")
     switch (c) {
-    case '.': printf("Точка"); break;
-    case ',': printf("Запятая"); break;
-    case '!': printf("Восклицательный знак"); break;
-    case '?': printf("Вопросительный знак"); break;
-    default: printf("Неизвестный знак препинания");
+    case '.': printf("РўРѕС‡РєР°"); break;
+    case ',': printf("Р—Р°РїСЏС‚Р°СЏ"); break;
+    case '!': printf("Р’РѕСЃРєР»РёС†Р°С‚РµР»СЊРЅС‹Р№ Р·РЅР°Рє"); break;
+    case '?': printf("Р’РѕРїСЂРѕСЃРёС‚РµР»СЊРЅС‹Р№ Р·РЅР°Рє"); break;
+    default: printf("РќРµРёР·РІРµСЃС‚РЅС‹Р№ Р·РЅР°Рє РїСЂРµРїРёРЅР°РЅРёСЏ");
     }
 
     return 0;
